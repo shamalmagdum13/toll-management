@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/toll-management/static/css/main.bf872a0e.chunk.css",
+    "main.js": "/toll-management/static/js/main.794ef81e.chunk.js",
+    "main.js.map": "/toll-management/static/js/main.794ef81e.chunk.js.map",
+    "runtime-main.js": "/toll-management/static/js/runtime-main.ef18cf17.js",
+    "runtime-main.js.map": "/toll-management/static/js/runtime-main.ef18cf17.js.map",
+    "static/js/2.6a309408.chunk.js": "/toll-management/static/js/2.6a309408.chunk.js",
+    "static/js/2.6a309408.chunk.js.map": "/toll-management/static/js/2.6a309408.chunk.js.map",
+    "static/js/3.db8bbd12.chunk.js": "/toll-management/static/js/3.db8bbd12.chunk.js",
+    "static/js/3.db8bbd12.chunk.js.map": "/toll-management/static/js/3.db8bbd12.chunk.js.map",
+    "index.html": "/toll-management/index.html",
+    "precache-manifest.31a5e39b885b005abb894e31c43014bf.js": "/toll-management/precache-manifest.31a5e39b885b005abb894e31c43014bf.js",
+    "service-worker.js": "/toll-management/service-worker.js",
+    "static/css/main.bf872a0e.chunk.css.map": "/toll-management/static/css/main.bf872a0e.chunk.css.map",
+    "static/js/2.6a309408.chunk.js.LICENSE.txt": "/toll-management/static/js/2.6a309408.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.ef18cf17.js",
+    "static/js/2.6a309408.chunk.js",
+    "static/css/main.bf872a0e.chunk.css",
+    "static/js/main.794ef81e.chunk.js"
+  ]
+}
